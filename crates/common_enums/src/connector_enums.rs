@@ -135,6 +135,7 @@ pub enum Connector {
     Mifinity,
     Mollie,
     Moneris,
+    Mtnmomo,
     Multisafepay,
     Netcetera,
     Nexinets,
@@ -147,6 +148,7 @@ pub enum Connector {
     Nuvei,
     // Opayo, added as template code for future usage
     Opennode,
+    Orangemoney,
     Paybox,
     // Payeezy, As psync and rsync are not supported by this connector, it is added as template code for future usage
     Payload,
@@ -370,6 +372,7 @@ impl Connector {
             | Self::Mifinity
             | Self::Mollie
             | Self::Moneris
+            | Self::Mtnmomo
             | Self::Multisafepay
             | Self::Nexinets
             | Self::Nexixpay
@@ -377,6 +380,7 @@ impl Connector {
             | Self::Nordea
             | Self::Novalnet
             | Self::Opennode
+            | Self::Orangemoney
             | Self::Paybox
             | Self::Payload
             | Self::Payme
