@@ -295,6 +295,8 @@ pub enum CardRedirectType {
 #[strum(serialize_all = "snake_case")]
 pub enum MobilePaymentType {
     DirectCarrierBilling,
+    MtnMobileMoney,
+    OrangeMoney,
 }
 
 #[derive(

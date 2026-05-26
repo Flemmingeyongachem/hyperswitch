@@ -216,6 +216,12 @@ impl IntoDirValue for (global_enums::PaymentMethodType, global_enums::PaymentMet
             global_enums::PaymentMethodType::DirectCarrierBilling => {
                 Ok(dirval!(MobilePaymentType = DirectCarrierBilling))
             }
+            global_enums::PaymentMethodType::MtnMobileMoney => {
+                Ok(dirval!(MobilePaymentType = MtnMobileMoney))
+            }
+            global_enums::PaymentMethodType::OrangeMoney => {
+                Ok(dirval!(MobilePaymentType = OrangeMoney))
+            }
             global_enums::PaymentMethodType::Eft => Ok(dirval!(BankRedirectType = Eft)),
             global_enums::PaymentMethodType::EftDebitOrder => {
                 Ok(dirval!(BankDebitType = EftDebitOrder))

@@ -344,6 +344,12 @@ impl IntoDirValue for (api_enums::PaymentMethodType, api_enums::PaymentMethod) {
             api_enums::PaymentMethodType::DirectCarrierBilling => {
                 Ok(dirval!(MobilePaymentType = DirectCarrierBilling))
             }
+            api_enums::PaymentMethodType::MtnMobileMoney => {
+                Ok(dirval!(MobilePaymentType = MtnMobileMoney))
+            }
+            api_enums::PaymentMethodType::OrangeMoney => {
+                Ok(dirval!(MobilePaymentType = OrangeMoney))
+            }
             api_enums::PaymentMethodType::IndonesianBankTransfer => {
                 Ok(dirval!(BankTransferType = IndonesianBankTransfer))
             }
