@@ -1776,6 +1776,14 @@ pub enum MobilePaymentData {
         /// Unique user identifier
         client_uid: Option<String>,
     },
+    MtnMobileMoney {
+        /// Phone number in international format without + (e.g. 237671234567)
+        msisdn: Secret<String>,
+    },
+    OrangeMoney {
+        /// Phone number in international format without + (e.g. 237691234567)
+        msisdn: Secret<String>,
+    },
 }
 
 #[cfg(feature = "v2")]
@@ -3166,6 +3174,12 @@ impl From<api_models::payments::MobilePaymentData> for MobilePaymentData {
                 msisdn,
                 client_uid,
             } => Self::DirectCarrierBilling { msisdn, client_uid },
+            api_models::payments::MobilePaymentData::MtnMobileMoney { msisdn } => {
+                Self::MtnMobileMoney { msisdn }
+            }
+            api_models::payments::MobilePaymentData::OrangeMoney { msisdn } => {
+                Self::OrangeMoney { msisdn }
+            }
         }
     }
 }
@@ -3176,6 +3190,8 @@ impl From<MobilePaymentData> for api_models::payments::MobilePaymentData {
             MobilePaymentData::DirectCarrierBilling { msisdn, client_uid } => {
                 Self::DirectCarrierBilling { msisdn, client_uid }
             }
+            MobilePaymentData::MtnMobileMoney { msisdn } => Self::MtnMobileMoney { msisdn },
+            MobilePaymentData::OrangeMoney { msisdn } => Self::OrangeMoney { msisdn },
         }
     }
 }
@@ -3510,6 +3526,8 @@ impl GetPaymentMethodType for MobilePaymentData {
     fn get_payment_method_type(&self) -> api_enums::PaymentMethodType {
         match self {
             Self::DirectCarrierBilling { .. } => api_enums::PaymentMethodType::DirectCarrierBilling,
+            Self::MtnMobileMoney { .. } => api_enums::PaymentMethodType::MtnMobileMoney,
+            Self::OrangeMoney { .. } => api_enums::PaymentMethodType::OrangeMoney,
         }
     }
 }

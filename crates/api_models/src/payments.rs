@@ -5490,6 +5490,20 @@ pub enum MobilePaymentData {
         #[smithy(value_type = "Option<String>")]
         client_uid: Option<String>,
     },
+    #[smithy(nested_value_type)]
+    MtnMobileMoney {
+        /// Phone number in international format without + (e.g. 237671234567)
+        #[schema(value_type = String, example = "237671234567")]
+        #[smithy(value_type = "String")]
+        msisdn: Secret<String>,
+    },
+    #[smithy(nested_value_type)]
+    OrangeMoney {
+        /// Phone number in international format without + (e.g. 237691234567)
+        #[schema(value_type = String, example = "237691234567")]
+        #[smithy(value_type = "String")]
+        msisdn: Secret<String>,
+    },
 }
 
 #[derive(
