@@ -89,6 +89,7 @@ pub struct Connectors {
     pub mollie: ConnectorParams,
     pub moneris: ConnectorParams,
     pub mpgs: ConnectorParams,
+    pub mtnmomo: ConnectorParams,
     pub multisafepay: ConnectorParams,
     pub netcetera: ConnectorParams,
     pub nexinets: ConnectorParams,

@@ -74,6 +74,7 @@ pub mod mifinity;
 pub mod mollie;
 pub mod moneris;
 pub mod mpgs;
+pub mod mtnmomo;
 pub mod multisafepay;
 pub mod netcetera;
 pub mod nexinets;
