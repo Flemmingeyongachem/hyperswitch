@@ -1,0 +1,9 @@
+{
+  "info": {
+    "_postman_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "mtnmomo",
+    "description": "## MTN Mobile Money (Cameroon)\n\nDirect USSD push payment via MTN MoMo API — no aggregator. The flow is:\n1. POST /payments → returns `authentication_pending` while USSD prompt is sent to the customer.\n2. GET /payments/:id?force_sync=true → polls until `succeeded` or `failed`.\n\n### Auth credentials (SignatureKey)\n- `connector_api_key` — Ocp-Apim-Subscription-Key\n- `connector_key1` — API User UUID\n- `connector_api_secret` — API Key\n\n### Base URLs\n| Environment | Base URL |\n| --- | --- |\n| Sandbox | https://sandbox.hyperswitch.io |\n| Production | https://router.juspay.io |",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "25737662"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "method": "POST",
+  "header": [
+    {
+      "key": "Content-Type",
+      "value": "application/json"
+    },
+    {
+      "key": "Accept",
+      "value": "application/json"
+    }
+  ],
+  "body": {
+    "mode": "raw",
+    "options": {
+      "raw": {
+        "language": "json"
+      }
+    },
+    "raw_json_formatted": {
+      "amount": 25000,
+      "currency": "XAF",
+      "confirm": true,
+      "capture_method": "automatic",
+      "customer_id": "CameroonCustomer",
+      "email": "customer@example.cm",
+      "name": "Jean Dupont",
+      "phone": "237699123456",
+      "phone_country_code": "+237",
+      "description": "Traffic infraction fine payment",
+      "authentication_type": "no_three_ds",
+      "return_url": "https://example.cm/return",
+      "payment_method": "mobile_payment",
+      "payment_method_type": "orange_money",
+      "payment_method_data": {
+        "mobile_payment": {
+          "orange_money": {
+            "msisdn": "237699123456"
+          }
+        }
+      },
+      "billing": {
+        "address": {
+          "city": "Yaounde",
+          "country": "CM",
+          "first_name": "Jean",
+          "last_name": "Dupont"
+        },
+        "phone": {
+          "number": "699123456",
+          "country_code": "+237"
+        }
+      },
+      "metadata": {
+        "infraction_id": "INF-2024-001",
+        "plate_number": "LT-1234-A"
+      }
+    }
+  },
+  "url": {
+    "raw": "{{baseUrl}}/payments",
+    "host": ["{{baseUrl}}"],
+    "path": ["payments"]
+  },
+  "description": "Initiate an Orange Money web-redirect payment. The response contains a `payment_url` in `connector_metadata` where the customer completes the payment. The response status will be `authentication_pending`."
+}

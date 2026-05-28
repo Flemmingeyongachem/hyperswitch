@@ -1,0 +1,9 @@
+{
+  "info": {
+    "_postman_id": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
+    "name": "orangemoney",
+    "description": "## Orange Money (Cameroon)\n\nDirect web-redirect payment via Orange Money API — no aggregator. The flow is:\n1. POST /payments → returns `authentication_pending` with a `payment_url` in `connector_metadata` for the customer to complete payment.\n2. GET /payments/:id?force_sync=true → polls until `succeeded` or `failed`.\n\n### Auth credentials (SignatureKey)\n- `connector_api_key` — client_id\n- `connector_key1` — client_secret\n- `connector_api_secret` — merchant_key\n\n### Base URLs\n| Environment | Base URL |\n| --- | --- |\n| Sandbox | https://sandbox.hyperswitch.io |\n| Production | https://router.juspay.io |",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "25737662"
+  }
+}
