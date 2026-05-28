@@ -87,6 +87,7 @@ pub mod novalnet;
 pub mod nuvei;
 pub mod opayo;
 pub mod opennode;
+pub mod orangemoney;
 pub mod paybox;
 pub mod payeezy;
 pub mod payjustnow;

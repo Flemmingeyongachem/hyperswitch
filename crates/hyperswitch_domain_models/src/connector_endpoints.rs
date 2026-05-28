@@ -102,6 +102,7 @@ pub struct Connectors {
     pub nuvei: ConnectorParams,
     pub opayo: ConnectorParams,
     pub opennode: ConnectorParams,
+    pub orangemoney: ConnectorParams,
     pub paybox: ConnectorParamsWithSecondaryBaseUrl,
     pub payeezy: ConnectorParams,
     pub payjustnow: ConnectorParams,
