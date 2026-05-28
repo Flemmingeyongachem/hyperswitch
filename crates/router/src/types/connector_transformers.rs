@@ -103,6 +103,7 @@ impl ForeignTryFrom<api_enums::Connector> for euclid::enums::RoutableConnectors 
             api_enums::Connector::Mifinity => Self::Mifinity,
             api_enums::Connector::Mollie => Self::Mollie,
             api_enums::Connector::Moneris => Self::Moneris,
+            api_enums::Connector::Mtnmomo => Self::Mtnmomo,
             api_enums::Connector::Multisafepay => Self::Multisafepay,
             api_enums::Connector::Netcetera => {
                 Err(common_utils::errors::ValidationError::InvalidValue {
@@ -118,6 +119,7 @@ impl ForeignTryFrom<api_enums::Connector> for euclid::enums::RoutableConnectors 
             api_enums::Connector::Novalnet => Self::Novalnet,
             api_enums::Connector::Nuvei => Self::Nuvei,
             api_enums::Connector::Opennode => Self::Opennode,
+            api_enums::Connector::Orangemoney => Self::Orangemoney,
             api_enums::Connector::Paybox => Self::Paybox,
             api_enums::Connector::Payjustnow => Self::Payjustnow,
             api_enums::Connector::Payjustnowinstore => Self::Payjustnowinstore,

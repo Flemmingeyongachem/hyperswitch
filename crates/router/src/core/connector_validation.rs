@@ -372,6 +372,10 @@ impl ConnectorAuthTypeAndMetadataValidation<'_> {
                 moneris::transformers::MonerisAuthType::try_from(self.auth_type)?;
                 Ok(())
             }
+            api_enums::Connector::Mtnmomo => {
+                mtnmomo::transformers::MtnmomoAuthType::try_from(self.auth_type)?;
+                Ok(())
+            }
             api_enums::Connector::Multisafepay => {
                 multisafepay::transformers::MultisafepayAuthType::try_from(self.auth_type)?;
                 Ok(())
@@ -418,6 +422,10 @@ impl ConnectorAuthTypeAndMetadataValidation<'_> {
             }
             api_enums::Connector::Opennode => {
                 opennode::transformers::OpennodeAuthType::try_from(self.auth_type)?;
+                Ok(())
+            }
+            api_enums::Connector::Orangemoney => {
+                orangemoney::transformers::OrangemoneyAuthType::try_from(self.auth_type)?;
                 Ok(())
             }
             api_enums::Connector::Paybox => {

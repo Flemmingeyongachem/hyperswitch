@@ -249,6 +249,9 @@ impl FeatureMatrixConnectorData {
                 enums::Connector::Moneris => {
                     Ok(ConnectorEnum::Old(Box::new(connector::Moneris::new())))
                 }
+                enums::Connector::Mtnmomo => {
+                    Ok(ConnectorEnum::Old(Box::new(connector::Mtnmomo::new())))
+                }
                 enums::Connector::Nexixpay => {
                     Ok(ConnectorEnum::Old(Box::new(connector::Nexixpay::new())))
                 }
@@ -268,6 +271,9 @@ impl FeatureMatrixConnectorData {
                 }
                 enums::Connector::Opennode => {
                     Ok(ConnectorEnum::Old(Box::new(connector::Opennode::new())))
+                }
+                enums::Connector::Orangemoney => {
+                    Ok(ConnectorEnum::Old(Box::new(connector::Orangemoney::new())))
                 }
                 enums::Connector::Phonepe => {
                     Ok(ConnectorEnum::Old(Box::new(connector::Phonepe::new())))

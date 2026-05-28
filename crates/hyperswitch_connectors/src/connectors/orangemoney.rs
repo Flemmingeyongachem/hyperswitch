@@ -76,8 +76,7 @@ impl api::RefundExecute for Orangemoney {}
 impl api::RefundSync for Orangemoney {}
 impl api::PaymentToken for Orangemoney {}
 
-impl
-    ConnectorIntegration<PaymentMethodToken, PaymentMethodTokenizationData, PaymentsResponseData>
+impl ConnectorIntegration<PaymentMethodToken, PaymentMethodTokenizationData, PaymentsResponseData>
     for Orangemoney
 {
     // Not Implemented

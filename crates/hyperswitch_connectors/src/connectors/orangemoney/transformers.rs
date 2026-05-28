@@ -96,9 +96,7 @@ pub struct OrangemoneyPaymentsRequest {
     pub reference: String,
 }
 
-impl TryFrom<&OrangemoneyRouterData<&PaymentsAuthorizeRouterData>>
-    for OrangemoneyPaymentsRequest
-{
+impl TryFrom<&OrangemoneyRouterData<&PaymentsAuthorizeRouterData>> for OrangemoneyPaymentsRequest {
     type Error = error_stack::Report<ConnectorError>;
     fn try_from(
         item: &OrangemoneyRouterData<&PaymentsAuthorizeRouterData>,
@@ -169,9 +167,11 @@ impl<F, T> TryFrom<ResponseRouterData<F, OrangemoneyPaymentsResponse, T, Payment
     fn try_from(
         item: ResponseRouterData<F, OrangemoneyPaymentsResponse, T, PaymentsResponseData>,
     ) -> Result<Self, Self::Error> {
-        let connector_metadata = item.response.data.as_ref().map(|d| {
-            serde_json::json!({ "payment_url": d.payment_url })
-        });
+        let connector_metadata = item
+            .response
+            .data
+            .as_ref()
+            .map(|d| serde_json::json!({ "payment_url": d.payment_url }));
         Ok(Self {
             status: common_enums::AttemptStatus::AuthenticationPending,
             response: Ok(PaymentsResponseData::TransactionResponse {
